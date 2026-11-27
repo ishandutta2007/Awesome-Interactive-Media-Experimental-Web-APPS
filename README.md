@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Interactive-Media-Experimental-Web-APPS/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Interactive-Media-Experimental-Web-APPS?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Interactive-Media-Experimental-Web-APPS/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Interactive-Media-Experimental-Web-APPS?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Interactive-Media-Experimental-Web-APPS/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Interactive-Media-Experimental-Web-APPS?style=social" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Interactive-Media-Experimental-Web-APPS/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Interactive-Media-Experimental-Web-APPS?style=flat-square&color=blue" alt="License" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -60,7 +60,7 @@ Commercial, cloud-hosted creative coding playgrounds, live shader communities, r
 
 ## 🔓 Open-Source Equivalents & Tools
 
-Free and open-source software (FOSS) creative coding libraries, shader live-coding environments, 3D WebGL/WebGPU engines, reactive notebooks, and self-hosted code sandboxes sorted by GitHub star count in descending order.
+Free and open-source software (FOSS) creative coding libraries, shader live-coding environments, 3D WebGL/WebGPU engines, reactive notebooks, and self-hosted code sandboxes sorted by GitHub Stars_Count in descending order.
 
 ### 🎨 Creative Coding, Generative Art & Interactive Web Apps
 
@@ -141,5 +141,5 @@ If you find this curated collection inspiring, useful for your creative coding e
 Contributions are warmly welcomed! Feel free to open a Pull Request to add more open-source creative coding libraries, WebGL/WebGPU shader studios, interactive audio-visual frameworks, or browser development sandboxes.
 
 1. Fork the repository.
-2. Add your project under the appropriate category with its GitHub star badge link and a concise description.
+2. Add your project under the appropriate category with its GitHub Stars_Badge link and a concise description.
 3. Submit a Pull Request.
