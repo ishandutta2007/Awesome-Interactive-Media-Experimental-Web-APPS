@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0b14"/>
+      <stop offset="50%" stop-color="#101226"/>
+      <stop offset="100%" stop-color="#07080e"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+
+    <!-- Glowing Filters -->
+    <filter id="glow-cyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="35" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="glow-pink" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="40" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="glow-purple" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="25" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Grid Pattern -->
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#252b48" stroke-width="0.75" stroke-opacity="0.35"/>
+      <circle cx="40" cy="40" r="1.5" fill="#6366f1" fill-opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title-text {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      font-size: 42px;
+      letter-spacing: -0.5px;
+    }
+    .subtitle-text {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      letter-spacing: 0.2px;
+      fill: #94a3b8;
+    }
+    .badge-pill {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    @keyframes orbMotion1 {
+      0% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(70px, 30px) scale(1.15); }
+      100% { transform: translate(0px, 0px) scale(1); }
+    }
+    @keyframes orbMotion2 {
+      0% { transform: translate(0px, 0px) scale(1.1); }
+      50% { transform: translate(-60px, -25px) scale(0.9); }
+      100% { transform: translate(0px, 0px) scale(1.1); }
+    }
+    @keyframes pulsePulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes dashCycle {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -120; }
+    }
+    .anim-orb-1 {
+      animation: orbMotion1 14s ease-in-out infinite;
+    }
+    .anim-orb-2 {
+      animation: orbMotion2 18s ease-in-out infinite;
+    }
+    .anim-wave {
+      animation: dashCycle 6s linear infinite;
+    }
+    .anim-pulse {
+      animation: pulsePulse 4s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Deep Cosmic Background Canvas -->
+  <rect width="1200" height="400" fill="url(#bgGrad)" />
+
+  <!-- Background Decorative Cyber Grid -->
+  <rect width="1200" height="400" fill="url(#cyberGrid)" />
+
+  <!-- Dynamic Ambient Glowing Orbs (Strictly in Background) -->
+  <g opacity="0.65">
+    <circle class="anim-orb-1" cx="220" cy="110" r="110" fill="#06b6d4" opacity="0.3" filter="url(#glow-cyan)"/>
+    <circle class="anim-orb-2" cx="980" cy="270" r="140" fill="#ec4899" opacity="0.25" filter="url(#glow-pink)"/>
+    <circle class="anim-orb-1" cx="620" cy="340" r="90" fill="#6366f1" opacity="0.28" filter="url(#glow-purple)"/>
+  </g>
+
+  <!-- Animated Interactive Media Vector Waves & Shader Beams (Background Depth) -->
+  <g fill="none" opacity="0.5">
+    <!-- Connecting Audio-Visual Sine Waves -->
+    <path class="anim-wave" d="M 0 320 C 300 240, 450 380, 700 300 S 1000 220, 1200 310" stroke="#38bdf8" stroke-width="2" stroke-dasharray="8 6" />
+    <path class="anim-wave" d="M 0 340 C 250 380, 500 260, 750 350 S 1050 290, 1200 350" stroke="#a855f7" stroke-width="2" stroke-dasharray="10 8" />
+    <path class="anim-pulse" d="M 150 360 C 400 310, 800 390, 1050 330" stroke="#ec4899" stroke-width="1.5" stroke-dasharray="4 4" />
+  </g>
+
+  <!-- Glassmorphism Foreground Container (Ensures 100% Title Legibility & High Contrast) -->
+  <rect x="70" y="45" width="1060" height="310" rx="24" fill="#0f172a" fill-opacity="0.75" stroke="#334155" stroke-width="1.2" stroke-opacity="0.8"/>
+  
+  <!-- Subtle Header Border Accent Line -->
+  <rect x="70" y="45" width="1060" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+  <!-- Center Decorative Visual Icon / Canvas Symbol -->
+  <g transform="translate(600, 105)">
+    <circle cx="0" cy="0" r="28" fill="#1e1b4b" stroke="#6366f1" stroke-width="2" />
+    <polygon points="-8,-12 12,0 -8,12" fill="#38bdf8" />
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#ec4899" stroke-width="1.5" stroke-dasharray="4 3" class="anim-pulse" />
+  </g>
+
+  <!-- High-Contrast Foreground Typography -->
+  <!-- Main Title -->
+  <text x="600" y="180" text-anchor="middle" class="title-text" fill="url(#textGrad)">
+    Awesome Interactive Media &amp; Web Apps
+  </text>
+
+  <!-- Subtitle / Tagline -->
+  <text x="600" y="218" text-anchor="middle" class="subtitle-text">
+    Curated Creative Coding Playgrounds • WebGL/WebGPU Shader Studios • Reactive Notebooks • Cloud Sandboxes
+  </text>
+
+  <!-- Interactive Category Pills (Foreground Badges) -->
+  <g transform="translate(600, 280)">
+    <!-- Pill 1: WebGL / WebGPU -->
+    <g transform="translate(-390, 0)">
+      <rect x="-85" y="-18" width="170" height="36" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+      <circle cx="-62" cy="0" r="5" fill="#38bdf8" />
+      <text x="-48" y="5" class="badge-pill" fill="#e2e8f0">WebGL &amp; Shaders</text>
+    </g>
+
+    <!-- Pill 2: Creative Coding -->
+    <g transform="translate(-195, 0)">
+      <rect x="-90" y="-18" width="180" height="36" rx="18" fill="#1e293b" stroke="#818cf8" stroke-width="1.2"/>
+      <circle cx="-68" cy="0" r="5" fill="#818cf8" />
+      <text x="-54" y="5" class="badge-pill" fill="#e2e8f0">Creative Coding</text>
+    </g>
+
+    <!-- Pill 3: 3D Spatial Engines -->
+    <g transform="translate(0, 0)">
+      <rect x="-85" y="-18" width="170" height="36" rx="18" fill="#1e293b" stroke="#c084fc" stroke-width="1.2"/>
+      <circle cx="-62" cy="0" r="5" fill="#c084fc" />
+      <text x="-48" y="5" class="badge-pill" fill="#e2e8f0">3D Web Engines</text>
+    </g>
+
+    <!-- Pill 4: Reactive Notebooks -->
+    <g transform="translate(195, 0)">
+      <rect x="-95" y="-18" width="190" height="36" rx="18" fill="#1e293b" stroke="#f472b6" stroke-width="1.2"/>
+      <circle cx="-72" cy="0" r="5" fill="#f472b6" />
+      <text x="-58" y="5" class="badge-pill" fill="#e2e8f0">Reactive Notebooks</text>
+    </g>
+
+    <!-- Pill 5: Cloud Sandboxes -->
+    <g transform="translate(390, 0)">
+      <rect x="-85" y="-18" width="170" height="36" rx="18" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+      <circle cx="-62" cy="0" r="5" fill="#34d399" />
+      <text x="-48" y="5" class="badge-pill" fill="#e2e8f0">Cloud Sandboxes</text>
+    </g>
+  </g>
+</svg>
