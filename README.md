@@ -75,6 +75,7 @@ Free and open-source software (FOSS) creative coding libraries, shader live-codi
 * **[rot.js](https://github.com/ondras/rot.js)** [![Stars](https://img.shields.io/github/stars/ondras/rot.js?style=social&color=white)](https://github.com/ondras/rot.js/stargazers) - Toolkit for browser roguelike procedural dungeon generation, FOV computations, RNG, and retro interactive ASCII/tile canvas displays.
 * **[p5.js Web Editor](https://github.com/processing/p5.js-web-editor)** [![Stars](https://img.shields.io/github/stars/processing/p5.js-web-editor?style=social&color=white)](https://github.com/processing/p5.js-web-editor/stargazers) - Official open-source, self-hostable cloud development environment and sketch gallery developed by the Processing Foundation.
 * **[cables.gl](https://github.com/cables-gl/cables_ui)** [![Stars](https://img.shields.io/github/stars/cables-gl/cables_ui?style=social&color=white)](https://github.com/cables-gl/cables_ui/stargazers) - Visual node-based programming environment for building interactive WebGL visualizers, procedural 3D scenes, and creative installations.
+* **[WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds)** [![Stars](https://img.shields.io/github/stars/anriku-ventures/webgpu-storm-clouds?style=social&color=white)](https://github.com/anriku-ventures/webgpu-storm-clouds/stargazers) - Draws clouds and lightning flashes on a WebGPU canvas. The demo lets you inspect the WGSL behind each effect.
 
 ### ⚡ WebGL, GLSL Shaders & Live Audio-Visual Studios
 
